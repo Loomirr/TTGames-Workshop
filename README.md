@@ -90,7 +90,7 @@ These targets do not imply those features already work.
 | The LEGO Movie Videogame, PC | DAT | [Archive index tools](docs/COMPATIBILITY_EXPANSION_2026-10-09.md). Character and cutscene assembly are not enabled. |
 | LEGO Star Wars III, PC | DAT | [Archive index tools](docs/COMPATIBILITY_EXPANSION_2026-10-09.md). Character and cutscene files remain unverified. |
 | LEGO Jurassic World, PC | DAT research | Unresolved archive indexes; no supported character workflow yet. |
-| LEGO Star Wars: The Skywalker Saga, PC | DAT research | Archive and character layouts remain unverified. |
+| LEGO Star Wars: The Skywalker Saga, PC | DAT, AN4, GHG/GSC, prefab_baked, texture | [Format documentation](games/tss/README.md) from original-file decoding and renders. No Workshop importer or exporter yet. |
 | The LEGO Ninjago Movie Videogame / LEGO Dimensions | Ninjago DAT/HDR; selected GHG and AN4 files | [Ninjago archive indexes](docs/ARCHIVE_COMPATIBILITY_2026-10-15.md) and [skeleton-transfer diagnostics](tools/skeleton_transfer/README.md). No general game importer/exporter. |
 | LEGO Marvel Super Heroes: Universe in Peril, Nintendo 3DS | BTGA, FUSE | [Texture and file tools](formats/btga/3ds/README.md). No full character or animation importer. |
 | LEGO Fortnite | Exported JSON, GLB, PNG; optional Paks extraction | [Static character profile](formats/fortnite/README.md). An external tool is needed for Paks extraction. No animation or game-format export. |

@@ -21,4 +21,5 @@ facial animation and native facial/material export**. See the
 - [LEGO Star Wars: The Video Game (2005), PC](lsw1/README.md)
 - [LEGO Star Wars II: The Original Trilogy, PC](lsw2/README.md): DAT -1 index, AN3/CU2 inspection, separate experimental HGP import/export; original-file and in-game export validation pending.
 - [LEGO Indiana Jones 1, Xbox 360 prototype](lij1-prototype/README.md)
+- [LEGO Star Wars: The Skywalker Saga, PC](tss/README.md): file format documentation (DAT, AN4 ANI-E, GHG/GSC meshes, skin weights and skeleton, prefabs, textures); no Workshop importer yet.
 - [LEGO Marvel Super Heroes: Universe in Peril, 3DS](lmsh-universe-in-peril/README.md)
