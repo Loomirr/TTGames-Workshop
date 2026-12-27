@@ -1,0 +1,45 @@
+Components in the Clone Wars Extractor Windows download
+
+The extractor is GPL-3.0-or-later; its source is in source/.
+The license texts of the components below are in licenses/.
+
+FFmpeg 7.1.1
+  License: GPL-3.0-or-later as built here
+  Source: https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz
+
+x264 (r3222)
+  License: GPL-2.0-or-later
+  Source: https://code.videolan.org/videolan/x264
+
+LAME
+  License: LGPL-2.0-or-later
+  Source: https://lame.sourceforge.io/
+
+mpg123
+  License: LGPL-2.1
+  Source: https://www.mpg123.de/
+
+libogg, libvorbis
+  License: BSD 3-clause, Xiph.Org Foundation
+  Source: https://xiph.org/downloads/
+
+GCC and MinGW-w64 runtime
+  License: GPL with runtime exception, and permissive
+  Source: https://www.mingw-w64.org/
+
+Python 3.13, with libffi, zlib and others
+  License: PSF and those listed in its file
+  Source: https://www.python.org/downloads/source/
+
+Tcl and Tk 8.6
+  License: Tcl/Tk license
+  Source: https://www.tcl-lang.org/software/tcltk/
+
+PyInstaller starter
+  License: GPL-2.0-or-later with exception for bundled programs
+  Source: https://pyinstaller.org/
+
+ffmpeg.exe is an unmodified FFmpeg built by source/build_ffmpeg.sh with only the
+parts this tool needs. Library versions are in "licenses/FFmpeg libraries.txt";
+their sources and build recipes are at https://repo.msys2.org/mingw/sources/.
+It runs as a separate program and can be replaced at _internal/ffmpeg.exe.

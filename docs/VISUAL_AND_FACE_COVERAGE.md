@@ -72,6 +72,7 @@ Every new game added to the project must receive these same completion items.
 | LEGO Indiana Jones 1, PC | Open | Open | Open | Open |
 | LEGO Indiana Jones 1, Xbox 360 prototype | Open | Open | Open | Open |
 | LEGO Marvel Super Heroes: Universe in Peril, Nintendo 3DS | Open | Open | Open | Open |
+| [LEGO Star Wars III: The Clone Wars, Nintendo 3DS](../formats/fuse/lsw3-3ds/README.md) | Approximate preview | Static assembly tested; fidelity open | Open | Open |
 | LEGO Fortnite, separate/deferred | Open | Open | Open | Open |
 
 Console, handheld, prototype and patched versions do not inherit a PC pass.

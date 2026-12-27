@@ -29,7 +29,7 @@ fresh-session checklist, see [AI contribution guide](docs/AI_CONTRIBUTING.md).
 | `formats/cu3/` | Cutscenes and shared native mesh, face, material, animation and archive readers |
 | `formats/hgp/lsw1/` | Original 2005 LSW1 PC HGP importer; separate from LSW2/TCS |
 | `formats/classic-pc/` | Independently licensed classic PC inspectors and raw Blender inspection |
-| `formats/an4/`, `formats/btga/`, `formats/nu20/` | Format-specific decoders and utilities; read each component's docs |
+| `formats/an4/`, `formats/btga/`, `formats/fuse/`, `formats/nu20/` | Format-specific decoders and utilities; read each component's docs |
 | `tools/skeleton_transfer/` | Cross-game mapping and transfer diagnostics |
 | `games/`, `docs/` | Coverage, evidence, workflows and remaining limits |
 | `builds/` | Current distributable tools made from repository source |

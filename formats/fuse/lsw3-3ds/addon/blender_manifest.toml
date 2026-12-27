@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+id = "lsw3_3ds"
+version = "0.4.7"
+name = "LEGO Star Wars III: The Clone Wars | Nintendo 3DS"
+tagline = "Import characters, models and animations"
+maintainer = "Clone Wars Blender addon contributors"
+type = "add-on"
+tags = ["Import-Export"]
+blender_version_min = "5.3.1"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Read selected models, manifest, skeletons, animations, textures"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc", "*.zip"]

@@ -165,6 +165,11 @@ shader fidelity. See [shading and quality checks](SHADING_AND_QUALITY.md).
 - AN4: observed ANI-D six-channel layouts, constants and packed type-6/7 curves.
   The original standalone BVH workflow targets the verified 63-joint HGOL v10 rig;
   the separate character addon supports additional validated native skeleton layouts.
+- LEGO Star Wars III: The Clone Wars, Nintendo 3DS: separate FUSE1.00 reader and
+  Blender 5.3.1 addon, tested with the USA release (CTR-P-ALGE). All 11,304 records
+  decode; 161 characters, 2,270 models and 175 skeletons import, and 2,184 of
+  2,194 matched animations apply. No decryption, game-format export or facial
+  playback. See the [component notes](../formats/fuse/lsw3-3ds/README.md).
 - 3DS BTGA: observed 56-byte texture header, PICA tiles, stored mips. The FUSE
   helper reads indexed payloads; it does not unpack encrypted ROMs.
   BTGA GUI 0.1.2 rejects short/trailing raw PICA payloads before allocating
