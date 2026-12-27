@@ -14,6 +14,8 @@ The Star Wars 1 and II addons need Blender 4.2 or newer; the other Blender
 downloads need 4.4 or newer. After installation, go to **File > Import**.
 These steps follow Blender's [installation guide](https://docs.blender.org/manual/en/4.4/editors/preferences/extensions.html).
 
+The LEGO Star Wars III: The Clone Wars (Nintendo 3DS) addon needs Blender 5.3.1.
+
 | Game or task | Download | What you can do / first steps |
 | --- | --- | --- |
 | LEGO Star Wars 1, PC | [Download ZIP · 0.1.10](blender/lsw1_hgp_importer-0.1.10.zip) | Import models, rigs, textures, facial shape keys and character layer lists. [Start here](../formats/hgp/lsw1/README.md). |
@@ -21,6 +23,7 @@ These steps follow Blender's [installation guide](https://docs.blender.org/manua
 | The Complete Saga / LEGO Batman 1, PC | [Download ZIP · 0.5.31](blender/TT_Character_Importer_0.5.31.zip) | Import models and rigs; costume assembly is incomplete. No animation playback or edited model export. [Start here](../formats/character/README.md#lego-batman-1-and-the-complete-saga). |
 | LEGO Batman 2 / Marvel Super Heroes / Batman 3 / The Hobbit / Marvel's Avengers, PC | [Download ZIP · 0.5.31](blender/TT_Character_Importer_0.5.31.zip) | Import characters and view supported animations. Some parts and materials need work; export is limited. [Start here](../formats/character/README.md). |
 | Marvel Super Heroes / Batman 3 cutscenes, PC | [Download ZIP · 0.1.37](blender/TT_Cutscene_Importer_0.1.37.zip) | Import supported actors, cameras and some stage geometry. Lighting, effects and other scene features remain incomplete. [Start here](../formats/cu3/README.md#blender-addon). |
+| LEGO Star Wars III: The Clone Wars, Nintendo 3DS | [Download ZIP · 0.4.7](blender/lsw3_3ds-0.4.7.zip) | Import characters, models, rigs, textures and animations from extracted files. [Start here](../formats/fuse/lsw3-3ds/README.md). |
 
 The two model rows using version 0.5.31 share **TT Character and Animation
 Importer**. Install it once, press **N** in the 3D Viewport, open **TT Character**,
@@ -52,6 +55,7 @@ layout. Separate era names alone would not make those files interchangeable.
 | Task | Download | Instructions |
 | --- | --- | --- |
 | Extract textures from LEGO Indiana Jones 1 Xbox 360 prototype files | [Windows x64 ZIP · 0.1.2](windows/LIJ1_360_Texture_Extractor-0.1.2-win64.zip) | [Texture extractor](../formats/nu20/lij1-xbox360/README.md) |
+| Extract and convert files from LEGO Star Wars III: The Clone Wars, Nintendo 3DS | [Windows x64 ZIP · 0.4.22](windows/Clone_Wars_Extractor-0.4.22-win64.zip) | [Clone Wars Extractor](../formats/fuse/lsw3-3ds/README.md) |
 | Examine classic PC model, cutscene and animation data from a command line | [Python ZIP · 0.1.3](python/Classic_PC_Inspectors-0.1.3.zip) | [Classic file tools](../formats/classic-pc/README.md) |
 
 ## Separate GUI downloads
@@ -76,8 +80,9 @@ The BTGA converter also needs Pillow.
 Each tool works by itself. The optional [combined toolbox](python/TTGames_Workshop_GUI-0.1.10.zip)
 puts several utilities in one window, but is not required.
 
-For the Windows extractor, extract its ZIP and run
-**LIJ1_360_Texture_Extractor.exe**. It needs no separate .NET installation.
+For the Windows extractors, extract the ZIP and run
+**LIJ1_360_Texture_Extractor.exe** or **Clone Wars Extractor.exe**. Neither needs
+a separate runtime.
 The Classic PC inspectors are command-line tools; use the Character addon
 if you want to inspect supported classic models in Blender.
 

@@ -3,6 +3,8 @@
 This is a collection of components, not a new license applied to all files.
 
 - The LSW1 importer retains GPL-3.0-or-later and its LICENSE file.
+- The LEGO Star Wars III: The Clone Wars (Nintendo 3DS) tools use GPL-3.0-or-later and retain
+  their [LICENSE](../formats/fuse/lsw3-3ds/LICENSE) and third-party notices.
 - The LSW2 HGP contribution by Gibby / stryderjoe retains its
   [MIT license](../formats/hgp/lsw2/LICENSE) and readable source.
 - The LIJ1 prototype extractor retains its MIT license and third-party notices.

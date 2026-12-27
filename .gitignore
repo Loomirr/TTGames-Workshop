@@ -65,6 +65,8 @@ local/
 *.log
 *.pdb
 *.rename.json
+Clone Wars Extractor.ini
+Clone Wars extract*/
 
 # Reviewed packages built from our own source; game assets remain forbidden.
 !builds/**/*.zip

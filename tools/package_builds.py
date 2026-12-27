@@ -81,7 +81,10 @@ def main():
         with ZipFile(file) as archive:
             assert archive.testzip() is None
             names=archive.namelist()
-            assert not any(Path(n).suffix.lower() in {'.hgp','.ghg','.gsc','.cu3','.dds','.png','.blend','.dll'} for n in names)
+            forbidden={'.hgp','.ghg','.gsc','.cu3','.dds','.png','.blend'}
+            # The Clone Wars Extractor ships its own runtime libraries.
+            if not file.name.startswith('Clone_Wars_Extractor-'):forbidden.add('.dll')
+            assert not any(Path(n).suffix.lower() in forbidden for n in names)
             if file.parent==addons:
                 assert not any(Path(n).suffix.lower() in {'.exe','.zip'} for n in names)
         record=dict(path=file.relative_to(builds).as_posix(),bytes=file.stat().st_size,sha256=sha(file))

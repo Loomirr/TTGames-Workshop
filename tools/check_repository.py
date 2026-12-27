@@ -89,6 +89,7 @@ def main():
     subprocess.run([sys.executable,str(ROOT/'formats/cu3/scripts/test_face_decoder_cli.py')],check=True,cwd=ROOT)
     subprocess.run([sys.executable,str(ROOT/'tools/check_docs.py')],check=True,cwd=ROOT)
     subprocess.run([sys.executable,str(ROOT/'formats/btga/3ds/test_fuse.py')],check=True,cwd=ROOT)
+    subprocess.run([sys.executable,str(ROOT/'formats/fuse/lsw3-3ds/tests/test_profile.py')],check=True,cwd=ROOT)
     subprocess.run([sys.executable,str(ROOT/'formats/cu3/scripts/test_archive_cc4_cli.py')],check=True,cwd=ROOT)
     from prune_builds import keep_latest
     assert not keep_latest(), 'Superseded build packages are still published'
@@ -104,6 +105,12 @@ def main():
                 for name in archive.namelist():
                     item=Path(name)
                     assert not item.is_absolute() and '..' not in item.parts,name
+                    if re.fullmatch(r'windows/Clone_Wars_Extractor-\d+\.\d+\.\d+-win64\.zip',package['path']):
+                        # Ships its own runtime, so it holds libraries as well as source.
+                        assert item.parts[0]=='Clone Wars Extractor',name
+                        assert item.suffix.lower()!='.exe' or name in {'Clone Wars Extractor/Clone Wars Extractor.exe','Clone Wars Extractor/_internal/ffmpeg.exe'},name
+                        assert item.suffix.lower() not in {'.fib','.cci','.blvl','.bfnmdl','.bfnskl','.bfnanm','.btga','.bwav','.wav','.moflex','.png','.blend'},name
+                        continue
                     assert item.suffix.lower() in {'.py','.pyw','.md','.txt','.toml','.exe'} or item.name in {'LICENSE','.gitignore'},name
                     if item.suffix.lower()=='.exe':
                         assert re.fullmatch(r'windows/LIJ1_360_Texture_Extractor-\d+\.\d+\.\d+-win64\.zip',package['path']) and name=='LIJ1_360_Texture_Extractor.exe',name

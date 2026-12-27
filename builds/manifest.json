@@ -21,6 +21,11 @@
       "sha256": "0b283bd769948a2d411b4eabf0accf9c7028f14785266f41b59c0dff4ba53fbb"
     },
     {
+      "path": "blender/lsw3_3ds-0.4.7.zip",
+      "bytes": 23033,
+      "sha256": "4611948e6b51eb4fbfcd9f39406650ccf4b1429082d9f8b0722ce7d382bb8e5c"
+    },
+    {
       "path": "python/BTGA_Texture_Converter_GUI-0.1.2.zip",
       "bytes": 9465,
       "sha256": "1a72060ba46cb4ed25557dd8c00993f2d41a77e1e890309d63ac79658762df14"
@@ -79,6 +84,11 @@
       "path": "python/TTGames_Workshop_GUI-0.1.10.zip",
       "bytes": 281058,
       "sha256": "f115efa2004f55d601b3749fe27ba12cce0b6080ea3675d482b768d4adbf590d"
+    },
+    {
+      "path": "windows/Clone_Wars_Extractor-0.4.22-win64.zip",
+      "bytes": 12185408,
+      "sha256": "1f1a3dbe62c5be2ff092fe895858262364863705d71ed60f2eeaf11d5ca48907"
     },
     {
       "path": "windows/LIJ1_360_Texture_Extractor-0.1.2-win64.zip",

@@ -15,6 +15,7 @@ Choose your game below. Click **Download ZIP**, then the **Download button
 | The Complete Saga / LEGO Batman 1, PC — models and rigs; no animation playback | [Download ZIP · 0.5.31](builds/blender/TT_Character_Importer_0.5.31.zip) | [Import classic models](formats/character/README.md#lego-batman-1-and-the-complete-saga) |
 | LEGO Batman 2 / Marvel Super Heroes / Batman 3 / The Hobbit / Marvel's Avengers, PC — characters and supported animations | [Download ZIP · 0.5.31](builds/blender/TT_Character_Importer_0.5.31.zip) | [Install and import](formats/character/README.md) |
 | Marvel Super Heroes / Batman 3, PC — cutscenes, with missing features | [Download ZIP · 0.1.37](builds/blender/TT_Cutscene_Importer_0.1.37.zip) | [Install and import](formats/cu3/README.md#blender-addon) |
+| LEGO Star Wars III: The Clone Wars, Nintendo 3DS — models and animations | [Download ZIP · 0.4.7](builds/blender/lsw3_3ds-0.4.7.zip) | [Extract, install and import](formats/fuse/lsw3-3ds/README.md) |
 
 In Blender, go to **Edit > Preferences > Get Extensions**, click the **drop-down
 arrow at the top right**, then select **Install from Disk** and choose the ZIP.
@@ -22,6 +23,8 @@ Enable the addon under **Add-ons**, then go to **File > Import**. For Star Wars
 1 and II, you can also drag the ZIP into the Blender window to install it.
 
 Star Wars 1 and II need **Blender 4.2+**; the other downloads need **4.4+**.
+The LEGO Star Wars III: The Clone Wars (Nintendo 3DS) addon needs
+**Blender 5.3.1**.
 The two model rows using version 0.5.31 share one download, listed in Blender
 as **TT Character and Animation Importer**. Install it once and choose your game.
 
@@ -89,6 +92,7 @@ These targets do not imply those features already work.
 | LEGO The Lord of the Rings, PC | DAT, CD, GHG, AN4 | [Archive and character inspection](formats/character/COMPATIBILITY.md). Sample model versions are outside the full character importer. |
 | The LEGO Movie Videogame, PC | DAT | [Archive index tools](docs/COMPATIBILITY_EXPANSION_2026-10-09.md). Character and cutscene assembly are not enabled. |
 | LEGO Star Wars III, PC | DAT | [Archive index tools](docs/COMPATIBILITY_EXPANSION_2026-10-09.md). Character and cutscene files remain unverified. |
+| LEGO Star Wars III: The Clone Wars, Nintendo 3DS | FIB, BLVL, BFNMDL, BFNSKL, BFNANM, BTGA | [Extractor and Blender addon](formats/fuse/lsw3-3ds/README.md): characters, models, rigs, textures and animations. Tested with the USA release. No game-format export. |
 | LEGO Jurassic World, PC | DAT research | Unresolved archive indexes; no supported character workflow yet. |
 | LEGO Star Wars: The Skywalker Saga, PC | DAT, AN4, GHG/GSC, prefab_baked, texture | [Format documentation](games/tss/README.md) from original-file decoding and renders. No Workshop importer or exporter yet. |
 | The LEGO Ninjago Movie Videogame / LEGO Dimensions | Ninjago DAT/HDR; selected GHG and AN4 files | [Ninjago archive indexes](docs/ARCHIVE_COMPATIBILITY_2026-10-15.md) and [skeleton-transfer diagnostics](tools/skeleton_transfer/README.md). No general game importer/exporter. |
